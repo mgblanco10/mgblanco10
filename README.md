@@ -194,17 +194,17 @@ Busco proyectos desafiantes en los que pueda aportar mi experiencia en desarroll
 
 #### Lo que me define:
 
-📚 Aprendizaje continuo: Me gusta seguir aprendiendo y creciendo como ingeniera de software. Disfruto descubrir nuevas tecnologías, entender cómo funcionan las cosas y mejorar la forma en la que desarrollo software. Me interesan especialmente los patrones de diseño, las arquitecturas escalables y buenas prácticas como SOLID o Clean Code, siempre con el objetivo de crear soluciones mantenibles y de calidad.
+📚📚 Aprendizaje continuo: Me gusta seguir aprendiendo y creciendo como ingeniera de software. Disfruto descubrir nuevas tecnologías, entender cómo funcionan las cosas y mejorar la forma en la que desarrollo software. Me interesan especialmente los patrones de diseño, las arquitecturas escalables y buenas prácticas como SOLID o Clean Code, siempre con el objetivo de crear soluciones mantenibles y de calidad.
 
-🚀 Pasión por los retos técnicos: Disfruto enfrentándome a problemas complejos y buscando soluciones que realmente aporten valor. Me llaman especialmente la atención el desarrollo de aplicaciones 3D interactivas, la optimización del rendimiento y los proyectos que combinan tecnología, creatividad e innovación.
+🚀🚀 Pasión por los retos técnicos: Disfruto enfrentándome a problemas complejos y buscando soluciones que realmente aporten valor. Me llaman especialmente la atención el desarrollo de aplicaciones 3D interactivas, la optimización del rendimiento y los proyectos que combinan tecnología, creatividad e innovación.
 
-🤝 Trabajo en equipo: Para mí, un buen proyecto no depende solo de la parte técnica, sino también de las personas que hay detrás. Valoro mucho la comunicación, la colaboración y poder aprender de otros. Me gusta trabajar con equipos multidisciplinares, compartir ideas y encontrar juntos la mejor solución.
+🤝🤝 Trabajo en equipo: Para mí, un buen proyecto no depende solo de la parte técnica, sino también de las personas que hay detrás. Valoro mucho la comunicación, la colaboración y poder aprender de otros. Me gusta trabajar con equipos multidisciplinares, compartir ideas y encontrar juntos la mejor solución.
 
-🔧 Versatilidad técnica: Mi experiencia se centra principalmente en el desarrollo Frontend, aunque también he trabajado en Backend, diseño de APIs y testing, incluyendo pruebas unitarias, de integración y end-to-end. Me gusta tener una visión global de las aplicaciones y entender cómo encajan sus diferentes partes para poder tomar mejores decisiones técnicas.
+🔧🔧 Versatilidad técnica: Mi experiencia se centra principalmente en el desarrollo Frontend, aunque también he trabajado en Backend, diseño de APIs y testing, incluyendo pruebas unitarias, de integración y end-to-end. Me gusta tener una visión global de las aplicaciones y entender cómo encajan sus diferentes partes para poder tomar mejores decisiones técnicas.
 
-✨ Actitud: Soy una persona curiosa, perseverante y positiva. Cuando me enfrento a un proyecto nuevo, intento hacerlo con ganas de aprender, aportar y mejorar. No siempre hay una solución sencilla a la primera, pero disfruto del proceso de probar, investigar y encontrar la mejor manera de hacerlo.
+✨✨ Actitud: Soy una persona curiosa, perseverante y positiva. Cuando me enfrento a un proyecto nuevo, intento hacerlo con ganas de aprender, aportar y mejorar. No siempre hay una solución sencilla a la primera, pero disfruto del proceso de probar, investigar y encontrar la mejor manera de hacerlo.
 
-💡 Siempre con ganas de nuevos retos: Me motiva seguir creciendo profesionalmente, trabajar con personas de las que pueda aprender y participar en proyectos que me permitan poner en práctica lo que sé mientras sigo descubriendo cosas nuevas.
+💡💡 Siempre con ganas de nuevos retos: Me motiva seguir creciendo profesionalmente, trabajar con personas de las que pueda aprender y participar en proyectos que me permitan poner en práctica lo que sé mientras sigo descubriendo cosas nuevas.
 
 En definitiva, soy una persona a la que le gusta aprender, resolver problemas y trabajar en equipo. Creo que los mejores resultados aparecen cuando hay curiosidad, colaboración y ganas de hacer las cosas cada vez un poco mejor. 
 ¡Siempre abierta a nuevos desafíos!
