@@ -206,7 +206,7 @@ Busco proyectos desafiantes en los que pueda aportar mi experiencia en desarroll
 
 💡💡 Siempre con ganas de nuevos retos: Me motiva seguir creciendo profesionalmente, trabajar con personas de las que pueda aprender y participar en proyectos que me permitan poner en práctica lo que sé mientras sigo descubriendo cosas nuevas.
 
-En definitiva, soy una persona a la que le gusta aprender, resolver problemas y trabajar en equipo. Creo que los mejores resultados aparecen cuando hay curiosidad, colaboración y ganas de hacer las cosas cada vez un poco mejor. 
+Soy una persona a la que le gusta aprender, resolver problemas y trabajar en equipo. Creo que los mejores resultados aparecen cuando hay curiosidad, colaboración y ganas de hacer las cosas cada vez un poco mejor. 
 ¡Siempre abierta a nuevos desafíos!
 
 <!-- [![Monica Blanco GitHub stats](https://github-readme-stats.vercel.app/api?username=mgblanco10)](https://github.com/mgblanco10/github-readme-stats)  -->
