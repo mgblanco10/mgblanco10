@@ -189,7 +189,7 @@ Busco proyectos retadores donde aportar valor en Frontend, entornos 3D e Intelig
 </table>
 
 
-#### Lo que me define:
+#### Que me define:
 
 📚 Aprendizaje continuo: Me gusta seguir aprendiendo y creciendo como ingeniera de software. Disfruto descubrir nuevas tecnologías, entender cómo funcionan las cosas y mejorar la forma en la que desarrollo software. Me interesan especialmente los patrones de diseño, las arquitecturas escalables y buenas prácticas como SOLID o Clean Code, siempre con el objetivo de crear soluciones mantenibles y de calidad.
 
