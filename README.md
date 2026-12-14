@@ -1,4 +1,4 @@
-<img src="./img/header.png" alt="Imagen del header donde me identifico" style="height: 160px; width: 100%;">
+<img src="./img/header.png" alt="Imagen del header donde me identifico" style="height: 150px; width: 100%;">
 
 # Sobre mi
 Soy desarrolladora de software especializada en experiencias 3D interactivas para la web y aplicaciones impulsadas por Inteligencia Artificial, enfocada en resolver retos técnicos complejos y crear soluciones intuitivas de alto rendimiento. Trabajo bajo buenas prácticas, código limpio y metodologías ágiles (Scrum y Kanban), con mentalidad de aprendizaje continuo.
